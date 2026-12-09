@@ -40,26 +40,29 @@ describe('App', () => {
       'Programación PLC',
       'Creación de HMI',
       'Oficina de Proyectos',
+      'Frigo',
     ]) {
       expect(screen.queryByText(removed)).not.toBeInTheDocument()
     }
   })
 
-  it('enlaza la demo y el codigo de Frigo', () => {
+  it('enlaza la demo y el codigo del demo de RAG, en el grupo de IA', () => {
     const { container } = renderApp()
     const projects = container.querySelector('#projects') as HTMLElement
+    expect(within(projects).getByRole('heading', { level: 3, name: 'IA' })).toBeInTheDocument()
     const card = within(projects)
-      .getByRole('heading', { name: 'Frigo' })
+      .getByRole('heading', { name: 'Preguntas y respuestas sobre documentos (RAG)' })
       .closest('article') as HTMLElement
 
     expect(within(card).getByRole('link', { name: 'Ver demo →' })).toHaveAttribute(
       'href',
-      'https://krin2.github.io/Frigo/',
+      'https://krin2.github.io/rag-document-qa/',
     )
     expect(within(card).getByRole('link', { name: 'Ver código →' })).toHaveAttribute(
       'href',
-      'https://github.com/Krin2/Frigo',
+      'https://github.com/Krin2/rag-document-qa',
     )
+    expect(within(card).getByText('BM25')).toBeInTheDocument()
   })
 
   it('enlaza la demo y el codigo del simulador HMI / PLC', () => {

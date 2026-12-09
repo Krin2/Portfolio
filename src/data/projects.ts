@@ -2,10 +2,10 @@ import graphToSql from '../assets/graph-to-sql.png'
 import componentLibrary from '../assets/component-library.png'
 import authFlow from '../assets/auth-flow.png'
 import hmiSimulator from '../assets/hmi-simulator.png'
-import frigo from '../assets/cta300.png'
+import ragDemo from '../assets/rag-demo.png'
 
-export type ProjectId = 'graphToSql' | 'componentLibrary' | 'authFlow' | 'hmiSimulator' | 'frigo'
-export type ProjectGroup = 'backend' | 'frontend' | 'automation'
+export type ProjectId = 'ragDemo' | 'graphToSql' | 'componentLibrary' | 'authFlow' | 'hmiSimulator'
+export type ProjectGroup = 'ai' | 'backend' | 'frontend' | 'automation'
 
 export interface Project {
   id: ProjectId
@@ -18,10 +18,18 @@ export interface Project {
   tags?: string[]
 }
 
-export const projectGroups: ProjectGroup[] = ['backend', 'frontend', 'automation']
+export const projectGroups: ProjectGroup[] = ['ai', 'backend', 'frontend', 'automation']
 
 // Los textos (nombre, alt, descripcion) estan en locales/*.json bajo projects.items.<id>
 export const projects: Project[] = [
+  {
+    id: 'ragDemo',
+    group: 'ai',
+    image: ragDemo,
+    href: 'https://krin2.github.io/rag-document-qa/',
+    repo: 'https://github.com/Krin2/rag-document-qa',
+    tags: ['RAG', 'BM25', 'React', 'TypeScript', 'Tailwind', 'Vitest'],
+  },
   {
     id: 'graphToSql',
     group: 'backend',
@@ -45,14 +53,6 @@ export const projects: Project[] = [
     href: 'https://krin2.github.io/auth-flow-demo/',
     repo: 'https://github.com/Krin2/auth-flow-demo',
     tags: ['React', 'TypeScript', 'Firebase Auth', 'Cypress', 'GitHub Actions'],
-  },
-  {
-    id: 'frigo',
-    group: 'frontend',
-    image: frigo,
-    href: 'https://krin2.github.io/Frigo/',
-    repo: 'https://github.com/Krin2/Frigo',
-    tags: ['HTML', 'CSS', 'JavaScript'],
   },
   {
     id: 'hmiSimulator',

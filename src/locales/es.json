@@ -128,6 +128,7 @@
   "projects": {
     "title": "Proyectos",
     "groups": {
+      "ai": "IA",
       "backend": "Backend",
       "frontend": "Frontend",
       "automation": "Automatización"
@@ -135,6 +136,11 @@
     "demo": "Ver demo →",
     "code": "Ver código →",
     "items": {
+      "ragDemo": {
+        "name": "Preguntas y respuestas sobre documentos (RAG)",
+        "alt": "Demo de RAG respondiendo con citas qué bases de datos usó y los fragmentos recuperados",
+        "desc": "Pipeline RAG que corre en el navegador: divide documentos en fragmentos, recupera con BM25, responde citando las fuentes y se abstiene si el texto no tiene la respuesta. Muestra el prompt que recibiría un LLM."
+      },
       "graphToSql": {
         "name": "Graph to SQL migrator",
         "alt": "Grafo de películas, personas y géneros dibujado por la demo",
@@ -154,11 +160,6 @@
         "name": "Simulador HMI / PLC",
         "alt": "Tanque con los niveles HH y H encendidos y la entrada cerrada por nivel alto-alto",
         "desc": "Control de nivel de un tanque: programa PLC con interbloqueos y alarmas ISA-18.2, proceso simulado y una HMI de alto rendimiento, todo en TypeScript."
-      },
-      "frigo": {
-        "name": "Frigo",
-        "alt": "Captura del proyecto Frigo",
-        "desc": "Hecho con HTML, CSS y JavaScript puro."
       }
     }
   },
