@@ -1,10 +1,10 @@
-export type ExperienceId = 'freelanceUS' | 'intive' | 'freelanceEU' | 'renault' | 'automation'
+export type ExperienceId = 'condottieri' | 'intive' | 'freelanceEU' | 'renault' | 'vmc' | 'sami'
 export type ExperienceCategory = 'software' | 'automation'
 
 export interface Experience {
   id: ExperienceId
   category: ExperienceCategory
-  /** Formato AAAA-MM; end null significa "hasta hoy" */
+  /** Formato AAAA-MM (o solo AAAA); end null significa "hasta hoy" */
   start: string
   end: string | null
   technologies: string[]
@@ -13,11 +13,20 @@ export interface Experience {
 // Los textos (cargo, lugar, descripcion, tareas) estan en locales/*.json bajo experience.items.<id>
 export const experience: Experience[] = [
   {
-    id: 'freelanceUS',
+    id: 'condottieri',
     category: 'software',
-    start: '2023-08',
+    start: '2023-09',
     end: null,
-    technologies: ['React', 'TypeScript', 'Neo4j', 'MariaDB', 'MySQL', 'AWS', 'Storybook'],
+    technologies: [
+      'React',
+      'TypeScript',
+      'Neo4j',
+      'MariaDB',
+      'MySQL',
+      'AWS',
+      'Storybook',
+      'Tailwind',
+    ],
   },
   {
     id: 'intive',
@@ -25,18 +34,15 @@ export const experience: Experience[] = [
     start: '2021-04',
     end: '2023-08',
     technologies: [
-      'C#',
-      '.NET',
-      'MVC',
-      'Auth0',
-      'Firebase',
+      'Node.js',
+      'TypeScript',
       'JavaScript',
+      'NestJS',
+      'Firebase',
+      'Auth0',
       'Cypress',
       'GitHub Actions',
-      'Segment',
-      'TypeScript',
-      'NestJS',
-      'Blockchain',
+      'C#',
     ],
   },
   {
@@ -44,20 +50,27 @@ export const experience: Experience[] = [
     category: 'software',
     start: '2022-06',
     end: '2022-12',
-    technologies: ['TypeScript', 'Auth0', 'SQLite'],
+    technologies: ['TypeScript', 'Auth0', 'Docker'],
   },
   {
     id: 'renault',
     category: 'automation',
-    start: '2015-01',
-    end: '2018-08',
+    start: '2015',
+    end: '2018',
     technologies: [],
   },
   {
-    id: 'automation',
+    id: 'vmc',
     category: 'automation',
-    start: '2011-06',
-    end: '2021-04',
-    technologies: ['PLC', 'HMI', 'AutoCAD'],
+    start: '2018',
+    end: '2021',
+    technologies: ['HMI'],
+  },
+  {
+    id: 'sami',
+    category: 'automation',
+    start: '2011',
+    end: '2015',
+    technologies: ['PLC', 'HMI'],
   },
 ]

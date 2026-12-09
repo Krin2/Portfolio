@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { contact } from '../data/contact'
 import { GitHubIcon, LinkedInIcon } from './icons'
 
 const linkClass = 'text-muted hover:text-accent'
@@ -11,7 +12,7 @@ export default function Footer() {
       <p>{t('footer.rights')}</p>
       <p className="flex gap-4">
         <a
-          href="https://github.com/Krin2"
+          href={contact.github}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
@@ -20,7 +21,7 @@ export default function Footer() {
           <GitHubIcon className="size-[1.1rem]" />
         </a>
         <a
-          href="https://www.linkedin.com/in/marcos-frigerio/"
+          href={contact.linkedin}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"

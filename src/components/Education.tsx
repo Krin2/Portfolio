@@ -7,9 +7,15 @@ export default function Education() {
 
   return (
     <Section id="education" title={t('education.title')}>
-      <div className="bg-surface border-border mb-8 max-w-3xl rounded-xl border p-5">
-        <h3 className="text-lg font-semibold">{t('education.degree')}</h3>
-        <p className="text-muted">{t('education.degreeOrg')}</p>
+      <div className="mb-8 grid max-w-3xl gap-5 sm:grid-cols-2">
+        <div className="bg-surface border-border rounded-xl border p-5">
+          <h3 className="text-lg font-semibold">{t('education.ai')}</h3>
+          <p className="text-muted">{t('education.aiOrg')}</p>
+        </div>
+        <div className="bg-surface border-border rounded-xl border p-5">
+          <h3 className="text-lg font-semibold">{t('education.degree')}</h3>
+          <p className="text-muted">{t('education.degreeOrg')}</p>
+        </div>
       </div>
 
       <h3 className="text-accent mb-4 text-sm font-semibold tracking-wide uppercase">

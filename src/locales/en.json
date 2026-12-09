@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Marcos Frigerio | Fullstack Developer",
-    "description": "Marcos Frigerio's portfolio: fullstack developer experienced in React, TypeScript and Node.js, with 10 prior years in industrial automation.",
-    "ogDescription": "Experience, skills and projects of Marcos Frigerio: fullstack development and industrial automation."
+    "title": "Marcos Frigerio | Full Stack Developer",
+    "description": "Marcos Frigerio's portfolio: Full Stack developer experienced in React, TypeScript, Node.js and NestJS across FinTech, digital identity and blockchain.",
+    "ogDescription": "Experience, skills and projects of Marcos Frigerio: Full Stack development with React, TypeScript and Node.js / NestJS."
   },
   "accessibility": {
     "skip": "Skip to content",
@@ -15,8 +15,7 @@
     "themeToDark": "Switch to dark mode",
     "themeTitle": "Toggle theme",
     "langSwitch": "Change language to Spanish",
-    "langTitle": "Change language",
-    "level": "Level {{level}} of {{max}}"
+    "langTitle": "Change language"
   },
   "lang": {
     "label": "ES"
@@ -31,71 +30,65 @@
   },
   "hero": {
     "eyebrow": "Hi, I'm",
-    "role": "Fullstack Developer",
-    "lead": "Electronic engineer with 10 years in industrial automation. Today I build software with React, TypeScript and Node.js for clients in the US and Europe.",
+    "role": "Full Stack Developer",
+    "lead": "Experience delivering production software across FinTech, digital identity, blockchain and enterprise platforms with React, TypeScript, Node.js and NestJS. Before that, 10 years in industrial automation.",
     "viewProjects": "View projects",
     "downloadCv": "Download CV (PDF)"
   },
   "experience": {
     "title": "Experience",
     "present": "Present",
-    "automationToggle": "Industrial automation experience",
+    "automationToggle": "Previous engineering experience",
     "items": {
-      "freelanceUS": {
-        "role": "Software Developer - Freelance",
-        "location": "Client in the US",
-        "intro": "As a fullstack developer I have taken part in:",
+      "condottieri": {
+        "role": "Full Stack Developer - Condottieri, Killphonic Rights",
+        "location": "USA - Remote",
+        "intro": "Working on enterprise web platforms and production software solutions using React, TypeScript and cloud-based technologies.",
         "bullets": [
-          "Building new features using React, TypeScript, Neo4j and MariaDB as the main technologies.",
-          "Implementing improvements on an existing website.",
-          "Migrating the database from Neo4j to MySQL.",
-          "Creating scripts to verify and fix the databases.",
-          "Identifying and solving software problems, providing support to the client.",
-          "Deploying new versions of the website using AWS.",
-          "Migrating the UI to Storybook to build reusable generic components."
+          "Delivered new functionality for customer-facing applications using React and TypeScript.",
+          "Implemented reusable UI components and design-system patterns using Storybook.",
+          "Supported database modernization initiatives involving Neo4j, MariaDB and MySQL.",
+          "Performed AWS deployments and release activities.",
+          "Investigated production issues and implemented corrective solutions.",
+          "Developed automation scripts for database validation and consistency checks."
         ]
       },
       "intive": {
         "role": "Software Developer - Intive",
-        "location": "Projects for clients in the US",
-        "intro": "I took part in several projects following Scrum, focused on authentication, streaming and blockchain:",
+        "location": "Argentina - Remote",
+        "intro": "Worked on software projects for U.S.-based clients, contributing to the development of products across the FinTech, digital identity, streaming and blockchain industries.",
         "bullets": [
-          "<strong>Open the gate.</strong> Created and modeled objects for a streaming platform using C#, .NET and the MVC pattern.",
-          "<strong>Let them In.</strong> Took part in migrating an authentication process from Auth0 to a new one based on Firebase, using JavaScript as the main technology. Implemented integration tests using Cypress and GitHub Actions. Created a script to read and write in bulk on Firebase. We used Segment to store logs and analyze data.",
-          "<strong>BitGo.</strong> Implemented new features related to crypto assets such as Solana, Near, Avalanche and Algorand, using TypeScript and JavaScript.",
-          "<strong>MAAT.</strong> Developed features in TypeScript and NestJS to audit data using Blockchain technology."
+          "Developed backend functionality for cryptocurrency wallet platforms using Node.js and TypeScript.",
+          "Contributed to enterprise identity modernization initiatives involving Auth0, Firebase Authentication and Google Cloud services.",
+          "Designed and implemented automated integration testing pipelines using Cypress and GitHub Actions.",
+          "Participated in streaming platform integrations through Quickplay APIs using C#.",
+          "Developed backend services for blockchain-related solutions using NestJS.",
+          "Collaborated within distributed international teams following modern software development practices."
         ]
       },
       "freelanceEU": {
         "role": "Software Developer - Freelance",
-        "location": "Client in Europe",
-        "intro": "I took part in building a Proof of Concept for a website forum. We used TypeScript, Auth0 and SQLite as the main technologies.",
+        "location": "Spain - Remote",
+        "intro": "Development of a proof-of-concept platform for a Spanish organization.",
         "bullets": []
       },
       "renault": {
-        "role": "Automation Engineer - Renault",
+        "role": "Project Engineer - Renault Argentina",
         "location": "",
-        "intro": "As an automation engineer, I was part of the projects office at Renault Team America, where I carried out the following activities:",
-        "bullets": [
-          "Analyzed the existing facilities.",
-          "Prepared technical documentation for the modernization of the paint and assembly plants.",
-          "Supervised suppliers to make sure the Renault standard was implemented correctly.",
-          "Organized and took part in meetings to define solutions that benefit the interests of production, maintenance, safety and engineering areas.",
-          "Provided technical support to production and maintenance once the new facilities were completed."
-        ]
+        "intro": "Participation in manufacturing modernization projects, supplier coordination, technical specifications and implementation supervision.",
+        "bullets": []
       },
-      "automation": {
-        "role": "Automation Specialist - SAMI, AUSI, COMAU, VMC Refrigeración, Freelance",
-        "location": "Clients in Argentina and Brazil",
-        "intro": "",
-        "bullets": [
-          "Programmed PLCs and HMIs on production lines and robotic cells for the automotive, refrigeration and Oil & Gas industries.",
-          "Took part in commissioning production lines at Ford, Fiat, General Motors and PSA Brazil.",
-          "Configured nodes, safety devices, variable speed drives, valve blocks, sensors and actuators.",
-          "Did structured cabling.",
-          "Selected instruments for explosive atmospheres in Oil & Gas projects.",
-          "Drew electrical diagrams and technical documentation using AutoCAD."
-        ]
+      "vmc": {
+        "role": "Automation Engineer - VMC Refrigeración",
+        "location": "",
+        "intro": "Development of industrial software solutions, HMI systems, project documentation and database-related activities.",
+        "bullets": []
+      },
+      "sami": {
+        "role": "Automation Engineer - SAMI, AUSI, Comau",
+        "location": "",
+        "intro": "Industrial automation, PLC programming, HMI development, robotics integration and production-line commissioning.",
+        "bullets": []
       }
     }
   },
@@ -105,18 +98,31 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "data": "Databases",
-      "tools": "Tools and testing",
-      "auth": "Authentication and Web3",
+      "security": "Security and identity",
+      "cloud": "Cloud and DevOps",
+      "emerging": "Emerging technologies",
       "automation": "Industrial automation"
     },
+    "labels": {
+      "responsiveUi": "Responsive UI design",
+      "firebaseAuth": "Firebase Authentication",
+      "accessManagement": "Access management",
+      "authMigrations": "Authentication migrations",
+      "rag": "Retrieval-Augmented Generation (RAG)",
+      "aiAssisted": "AI-assisted development",
+      "llmApps": "LLM applications",
+      "genAi": "Generative AI workflows"
+    },
     "languagesTitle": "Languages",
-    "native": "(native)",
     "languages": {
       "es": "Spanish",
       "en": "English",
-      "it": "Italian",
-      "pt": "Portuguese",
-      "fr": "French"
+      "it": "Italian"
+    },
+    "languageLevels": {
+      "es": "Native",
+      "en": "Professional working proficiency",
+      "it": "A1 (currently studying)"
     }
   },
   "projects": {
@@ -160,13 +166,23 @@
     "title": "Education",
     "degree": "Electronic Engineering",
     "degreeOrg": "National University of Córdoba",
-    "coursesTitle": "Courses"
+    "coursesTitle": "Courses",
+    "ai": "AI Engineering",
+    "aiOrg": "Coderhouse (in progress)"
   },
   "about": {
     "title": "About me",
     "p1": "I was born in the province of Salta (Argentina), studied <strong>Electronic Engineering</strong> at the National University of Córdoba and live in Rafaela.",
-    "p2": "Since 2021 I build software for clients in the US and Europe, focused on <strong>React</strong>, <strong>TypeScript</strong> and <strong>Node.js</strong>, as well as authentication, streaming and blockchain. Before that I worked for 10 years as an automation specialist programming PLCs and HMIs.",
-    "p3": "I keep learning constantly: my latest courses include Claude Code, Docker, React and NestJS."
+    "p2": "Since 2021 I build software for clients in the US and Europe, focused on <strong>React</strong>, <strong>TypeScript</strong>, <strong>Node.js</strong> and <strong>NestJS</strong>, on FinTech, digital identity and blockchain projects. Before that I worked for 10 years in industrial automation.",
+    "p3": "I keep learning constantly: I'm currently studying AI Engineering at Coderhouse, alongside courses on Claude Code, Docker, React and NestJS.",
+    "specializationsTitle": "Specializations",
+    "specializations": {
+      "fullStack": "Full Stack Development",
+      "identity": "Authentication & identity platforms",
+      "fintech": "FinTech applications",
+      "blockchain": "Blockchain solutions",
+      "integrations": "Enterprise integrations"
+    }
   },
   "contact": {
     "title": "Contact",
@@ -174,5 +190,15 @@
   },
   "footer": {
     "rights": "© 2026 Marcos Frigerio"
+  },
+  "initiative": {
+    "title": "Strategic initiative",
+    "name": "Patrivo",
+    "subtitle": "Product discovery and architecture initiative",
+    "desc": "Personal initiative focused on defining a platform for personal wealth management.",
+    "r1": "Defined product vision and business scope.",
+    "r2": "Modeled domains related to personal finance, investments and real estate assets.",
+    "r3": "Evaluated architecture alternatives and platform boundaries.",
+    "r4": "Defined MVP scope and long-term roadmap."
   }
 }

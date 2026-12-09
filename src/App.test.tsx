@@ -15,7 +15,7 @@ describe('App', () => {
   it('muestra el nombre, el titulo y todas las secciones', () => {
     renderApp()
     expect(screen.getByRole('heading', { level: 1, name: 'Marcos Frigerio' })).toBeInTheDocument()
-    expect(screen.getByText('Desarrollador Fullstack')).toBeInTheDocument()
+    expect(screen.getByText('Desarrollador Full Stack')).toBeInTheDocument()
     for (const name of [
       'Experiencia',
       'Habilidades',
@@ -191,25 +191,24 @@ describe('App', () => {
 })
 
 describe('contenido del CV', () => {
-  it('lista los tres trabajos de software y deja la automatizacion colapsada', () => {
+  it('lista los tres trabajos de software y deja la ingenieria previa colapsada', () => {
     const { container } = renderApp()
     const experience = container.querySelector('#experience') as HTMLElement
 
     expect(within(experience).getByRole('heading', { name: 'Desarrollador de Software - Intive' }))
+    expect(within(experience).getByRole('heading', { level: 3, name: /Condottieri/ }))
     expect(
       within(experience).getAllByRole('heading', { level: 3, name: /Freelance/ }),
-    ).toHaveLength(
-      3, // dos de software y uno de automatizacion
-    )
+    ).toHaveLength(1)
 
     const details = experience.querySelector('details')!
     expect(details).not.toHaveAttribute('open')
-    expect(within(details).getAllByRole('article', { hidden: true })).toHaveLength(2)
+    expect(within(details).getAllByRole('article', { hidden: true })).toHaveLength(3)
   })
 
   it('muestra el periodo con "Presente" para el trabajo actual', () => {
     renderApp()
-    expect(screen.getByText(/2023 – Presente \| Cliente en EEUU/)).toBeInTheDocument()
+    expect(screen.getByText(/2023 – Presente \| EEUU - Remoto/)).toBeInTheDocument()
   })
 
   it('traduce la experiencia al ingles', async () => {
@@ -217,28 +216,40 @@ describe('contenido del CV', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Cambiar idioma a inglés' }))
 
     expect(screen.getByText('Software Developer - Intive')).toBeInTheDocument()
-    expect(screen.getByText(/2023 – Present \| Client in the US/)).toBeInTheDocument()
+    expect(screen.getByText(/2023 – Present \| USA - Remote/)).toBeInTheDocument()
   })
 
-  it('resalta los nombres de proyecto de Intive en negrita sin mostrar etiquetas', () => {
+  it('agrupa las habilidades como en el CV, sin niveles numericos', () => {
+    const { container } = renderApp()
+    const skills = container.querySelector('#skills') as HTMLElement
+    expect(
+      within(skills).getByRole('heading', { name: 'Tecnologías emergentes' }),
+    ).toBeInTheDocument()
+    expect(within(skills).getByText('NestJS')).toBeInTheDocument()
+    expect(
+      within(skills).getByText('Generación aumentada con recuperación (RAG)'),
+    ).toBeInTheDocument()
+    expect(within(skills).queryByRole('img')).not.toBeInTheDocument()
+  })
+
+  it('muestra los idiomas con el nivel del CV', () => {
+    const { container } = renderApp()
+    const skills = container.querySelector('#skills') as HTMLElement
+    expect(within(skills).getByText('Español').closest('li')).toHaveTextContent('Español - Nativo')
+    expect(within(skills).getByText('Italiano').closest('li')).toHaveTextContent('A1')
+    expect(within(skills).queryByText('Francés')).not.toBeInTheDocument()
+  })
+
+  it('muestra la iniciativa Patrivo y AI Engineering', () => {
     renderApp()
-    expect(screen.getByText('BitGo.').tagName).toBe('STRONG')
-    expect(document.body.textContent).not.toContain('<strong>')
+    expect(screen.getByRole('heading', { level: 3, name: 'Patrivo' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 3, name: 'AI Engineering' })).toBeInTheDocument()
   })
 
-  it('muestra los niveles de habilidad con texto accesible', () => {
+  it('no publica el telefono ni enlaces tel:', () => {
     const { container } = renderApp()
-    const skills = container.querySelector('#skills') as HTMLElement
-    const typescript = within(skills).getByText('TypeScript').closest('li') as HTMLElement
-    expect(within(typescript).getByRole('img', { name: 'Nivel 5 de 5' })).toBeInTheDocument()
-  })
-
-  it('muestra el espanol con 5 puntos y la etiqueta (nativo)', () => {
-    const { container } = renderApp()
-    const skills = container.querySelector('#skills') as HTMLElement
-    const spanish = within(skills).getByText('Español').closest('li') as HTMLElement
-    expect(within(spanish).getByRole('img', { name: 'Nivel 5 de 5' })).toBeInTheDocument()
-    expect(spanish).toHaveTextContent('Español (nativo)')
+    expect(container.querySelector('a[href^="tel:"]')).toBeNull()
+    expect(document.body.textContent).not.toMatch(/\+?\d{2,3}[\s-]?\d{3}[\s-]?\d{6,7}/)
   })
 
   it('agrupa los cursos por plataforma', () => {

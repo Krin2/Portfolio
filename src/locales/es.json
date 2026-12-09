@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Marcos Frigerio | Desarrollador Fullstack",
-    "description": "Portfolio de Marcos Frigerio: desarrollador fullstack con experiencia en React, TypeScript y Node.js, y 10 años previos en automatización industrial.",
-    "ogDescription": "Experiencia, habilidades y proyectos de Marcos Frigerio: desarrollo fullstack y automatización industrial."
+    "title": "Marcos Frigerio | Desarrollador Full Stack",
+    "description": "Portfolio de Marcos Frigerio: desarrollador Full Stack con experiencia en React, TypeScript, Node.js y NestJS en FinTech, identidad digital y blockchain.",
+    "ogDescription": "Experiencia, habilidades y proyectos de Marcos Frigerio: desarrollo Full Stack con React, TypeScript y Node.js / NestJS."
   },
   "accessibility": {
     "skip": "Saltar al contenido",
@@ -15,8 +15,7 @@
     "themeToDark": "Cambiar a modo oscuro",
     "themeTitle": "Cambiar tema",
     "langSwitch": "Cambiar idioma a inglés",
-    "langTitle": "Cambiar idioma",
-    "level": "Nivel {{level}} de {{max}}"
+    "langTitle": "Cambiar idioma"
   },
   "lang": {
     "label": "EN"
@@ -31,71 +30,65 @@
   },
   "hero": {
     "eyebrow": "Hola, soy",
-    "role": "Desarrollador Fullstack",
-    "lead": "Ingeniero electrónico con 10 años en automatización industrial. Hoy desarrollo software con React, TypeScript y Node.js para clientes de EEUU y Europa.",
+    "role": "Desarrollador Full Stack",
+    "lead": "Experiencia entregando software en producción en FinTech, identidad digital, blockchain y plataformas empresariales con React, TypeScript, Node.js y NestJS. Antes, 10 años en automatización industrial.",
     "viewProjects": "Ver proyectos",
     "downloadCv": "Descargar CV (PDF)"
   },
   "experience": {
     "title": "Experiencia",
     "present": "Presente",
-    "automationToggle": "Experiencia en automatización industrial",
+    "automationToggle": "Experiencia previa en ingeniería",
     "items": {
-      "freelanceUS": {
-        "role": "Desarrollador de Software - Freelance",
-        "location": "Cliente en EEUU",
-        "intro": "Como desarrollador FullStack he participado en:",
+      "condottieri": {
+        "role": "Desarrollador Full Stack - Condottieri, Killphonic Rights",
+        "location": "EEUU - Remoto",
+        "intro": "Trabajando en plataformas web empresariales y soluciones de software de producción usando React, TypeScript y tecnologías basadas en la nube.",
         "bullets": [
-          "La creación de nuevas funcionalidades usando React, TypeScript, Neo4j y MariaDB como tecnologías principales.",
-          "La implementación de mejoras sobre un sitio web existente.",
-          "La migración de la base de datos Neo4j a MySQL.",
-          "La creación de scripts para verificar y corregir las bases de datos.",
-          "La identificación y solución de problemas relacionados al software, brindando soporte al cliente.",
-          "La carga e implementación de nuevas versiones del sitio web usando AWS.",
-          "La migración de la UI usando Storybook para crear componentes genéricos reutilizables."
+          "Entregué nueva funcionalidad para aplicaciones dirigidas a clientes usando React y TypeScript.",
+          "Implementé componentes de UI reutilizables y patrones de sistema de diseño usando Storybook.",
+          "Apoyé iniciativas de modernización de bases de datos con Neo4j, MariaDB y MySQL.",
+          "Realicé despliegues en AWS y actividades de lanzamiento.",
+          "Investigué problemas en producción y puse en marcha soluciones correctivas.",
+          "Desarrollé scripts de automatización para validación de bases de datos y verificaciones de consistencia."
         ]
       },
       "intive": {
         "role": "Desarrollador de Software - Intive",
-        "location": "Proyectos para clientes en EEUU",
-        "intro": "Participé en diferentes proyectos bajo metodología Scrum, con foco en la autenticación, streaming y blockchain:",
+        "location": "Argentina - Remoto",
+        "intro": "Participé en proyectos de software para clientes de Estados Unidos, contribuyendo al desarrollo de productos en los sectores FinTech, identidad digital, plataformas de streaming y blockchain.",
         "bullets": [
-          "<strong>Open the gate.</strong> Creé y modelé objetos para una plataforma de streaming usando C#, .NET y el patrón MVC.",
-          "<strong>Let them In.</strong> Participé en la migración de un proceso de autenticación que usaba Auth0 hacia uno nuevo basado en Firebase, usando JavaScript como tecnología principal. Implementé los test de integración usando Cypress y GitHub Actions. Creé un script para leer y escribir de forma masiva en Firebase. Usamos Segment para almacenar logs y analizar los datos.",
-          "<strong>BitGo.</strong> Implementé nuevas funcionalidades relacionadas a activos crypto como Solana, Near, Avalanche y Algorand, usando TypeScript y JavaScript.",
-          "<strong>MAAT.</strong> Desarrollé funcionalidades en TypeScript y NestJS para auditar datos usando la tecnología Blockchain."
+          "Desarrollé funcionalidades de backend para plataformas de billeteras de criptomonedas usando Node.js y TypeScript.",
+          "Contribuí a iniciativas de modernización de identidad empresarial involucrando Auth0, Firebase Authentication y servicios de Google Cloud.",
+          "Diseñé e implementé pipelines de pruebas de integración automatizadas usando Cypress y GitHub Actions.",
+          "Participé en integraciones de plataformas de streaming a través de APIs de Quickplay usando C#.",
+          "Desarrollé servicios de backend para soluciones relacionadas con blockchain usando NestJS.",
+          "Colaboré en equipos internacionales distribuidos siguiendo prácticas modernas de desarrollo de software."
         ]
       },
       "freelanceEU": {
         "role": "Desarrollador de Software - Freelance",
-        "location": "Cliente en Europa",
-        "intro": "Participé de la creación de una Prueba de Concepto para un foro de un sitio web. Usamos TypeScript, Auth0 y SQLite como tecnologías principales.",
+        "location": "España - Remoto",
+        "intro": "Desarrollo de una plataforma proof-of-concept para una organización española.",
         "bullets": []
       },
       "renault": {
-        "role": "Ingeniero Automatista - Renault",
+        "role": "Ingeniero de Proyectos - Renault Argentina",
         "location": "",
-        "intro": "Como ingeniero automatista, fui parte de la oficina de proyectos de Renault Team America, en donde realicé las siguientes actividades:",
-        "bullets": [
-          "Analicé las instalaciones existentes.",
-          "Preparé documentación técnica para la modernización de las plantas de pintura y montaje.",
-          "Supervisé proveedores para asegurar que se implemente el estándar de Renault correctamente.",
-          "Organicé y participé en reuniones para definir soluciones que beneficien los intereses de las áreas de producción, mantenimiento, seguridad e ingeniería.",
-          "Di soporte técnico a las áreas de producción y mantenimiento al finalizar la implementación de las nuevas instalaciones."
-        ]
+        "intro": "Participación en proyectos de modernización de la fabricación, coordinación con proveedores, especificaciones técnicas y supervisión de la implementación.",
+        "bullets": []
       },
-      "automation": {
-        "role": "Automatista - SAMI, AUSI, COMAU, VMC Refrigeración, Freelance",
-        "location": "Clientes de Argentina y Brasil",
-        "intro": "",
-        "bullets": [
-          "Programé PLCs y HMIs en líneas de producción y celdas robotizadas para la industria automotriz, de refrigeración y Oil & Gas.",
-          "Participé en la puesta en marcha de líneas de producción en Ford, Fiat, General Motors y PSA Brasil.",
-          "Configuré nodos, elementos de seguridad, variadores de velocidad, bloques de válvulas, sensores y actuadores.",
-          "Realicé cableado estructurado.",
-          "Seleccioné instrumentos para ambientes explosivos en los proyectos de Oil & Gas.",
-          "Elaboré planos eléctricos y documentación técnica usando AutoCAD."
-        ]
+      "vmc": {
+        "role": "Ingeniero de Automatización - VMC Refrigeración",
+        "location": "",
+        "intro": "Desarrollo de soluciones de software industrial, sistemas HMI, documentación de proyectos y actividades relacionadas con bases de datos.",
+        "bullets": []
+      },
+      "sami": {
+        "role": "Ingeniero de Automatización - SAMI, AUSI, Comau",
+        "location": "",
+        "intro": "Automatización industrial, programación de PLC, desarrollo de HMI, integración de robótica y puesta en marcha de líneas de producción.",
+        "bullets": []
       }
     }
   },
@@ -105,18 +98,31 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "data": "Bases de datos",
-      "tools": "Herramientas y testing",
-      "auth": "Autenticación y Web3",
+      "security": "Seguridad e identidad",
+      "cloud": "Cloud y DevOps",
+      "emerging": "Tecnologías emergentes",
       "automation": "Automatización industrial"
     },
+    "labels": {
+      "responsiveUi": "Diseño responsive de UI",
+      "firebaseAuth": "Autenticación de Firebase",
+      "accessManagement": "Gestión de accesos",
+      "authMigrations": "Migraciones de autenticación",
+      "rag": "Generación aumentada con recuperación (RAG)",
+      "aiAssisted": "Desarrollo asistido por IA",
+      "llmApps": "Aplicaciones de LLM",
+      "genAi": "Flujos de trabajo de IA generativa"
+    },
     "languagesTitle": "Idiomas",
-    "native": "(nativo)",
     "languages": {
       "es": "Español",
       "en": "Inglés",
-      "it": "Italiano",
-      "pt": "Portugués",
-      "fr": "Francés"
+      "it": "Italiano"
+    },
+    "languageLevels": {
+      "es": "Nativo",
+      "en": "Dominio profesional del trabajo",
+      "it": "A1 (estudiando actualmente)"
     }
   },
   "projects": {
@@ -160,13 +166,23 @@
     "title": "Formación",
     "degree": "Ingeniería Electrónica",
     "degreeOrg": "Universidad Nacional de Córdoba",
-    "coursesTitle": "Cursos"
+    "coursesTitle": "Cursos",
+    "ai": "AI Engineering",
+    "aiOrg": "Coderhouse (en progreso)"
   },
   "about": {
     "title": "Sobre mí",
     "p1": "Nací en la provincia de Salta (Argentina), estudié <strong>Ingeniería Electrónica</strong> en la Universidad Nacional de Córdoba y vivo en Rafaela.",
-    "p2": "Desde 2021 desarrollo software para clientes de EEUU y Europa, con foco en <strong>React</strong>, <strong>TypeScript</strong> y <strong>Node.js</strong>, además de autenticación, streaming y blockchain. Antes trabajé 10 años como automatista programando PLCs y HMIs.",
-    "p3": "Sigo formándome de manera constante: mis últimos cursos incluyen Claude Code, Docker, React y NestJS."
+    "p2": "Desde 2021 desarrollo software para clientes de EEUU y Europa, con foco en <strong>React</strong>, <strong>TypeScript</strong>, <strong>Node.js</strong> y <strong>NestJS</strong>, en proyectos de FinTech, identidad digital y blockchain. Antes trabajé 10 años en automatización industrial.",
+    "p3": "Sigo formándome de manera constante: actualmente cursando AI Engineering en Coderhouse, además de cursos de Claude Code, Docker, React y NestJS.",
+    "specializationsTitle": "Especializaciones",
+    "specializations": {
+      "fullStack": "Desarrollo Full Stack",
+      "identity": "Plataformas de autenticación e identidad",
+      "fintech": "Aplicaciones FinTech",
+      "blockchain": "Soluciones blockchain",
+      "integrations": "Integraciones empresariales"
+    }
   },
   "contact": {
     "title": "Contacto",
@@ -174,5 +190,15 @@
   },
   "footer": {
     "rights": "© 2026 Marcos Frigerio"
+  },
+  "initiative": {
+    "title": "Iniciativa estratégica",
+    "name": "Patrivo",
+    "subtitle": "Iniciativa de descubrimiento y arquitectura de producto",
+    "desc": "Iniciativa personal enfocada en definir una plataforma para la gestión de la riqueza personal.",
+    "r1": "Definí la visión del producto y el alcance del negocio.",
+    "r2": "Modelé dominios relacionados con finanzas personales, inversiones y bienes raíces.",
+    "r3": "Evalué alternativas de arquitectura y límites de la plataforma.",
+    "r4": "Definí el alcance del MVP y la hoja de ruta a largo plazo."
   }
 }

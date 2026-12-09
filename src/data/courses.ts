@@ -9,6 +9,7 @@ export const courseGroups: CourseGroup[] = [
     provider: 'Udemy',
     courses: [
       'Curso Completo de Claude Code: Crea Aplicaciones con IA',
+      'Master the Art of Writing Clean Code in C#',
       'Maneja DOCKER en 5 días. Mejora como SysAdmin Linux o DevOps',
       'ReactJS Desde Cero',
       'Nest: Desarrollo backend escalable con Node',
@@ -30,4 +31,5 @@ export const courseGroups: CourseGroup[] = [
     courses: ['Diplomatura en administración de empresas'],
   },
   { provider: 'Microsoft', courses: ['Programador ASP .NET (curso oficial 2310C)'] },
+  { provider: 'EF SET', courses: ['EF SET English Certification'] },
 ]

@@ -13,7 +13,9 @@ export default function Contact() {
         <LinkButton variant="primary" href={`mailto:${contact.email}`}>
           {contact.email}
         </LinkButton>
-        <LinkButton href={`tel:${contact.phone}`}>{contact.phoneDisplay}</LinkButton>
+        <LinkButton href={contact.linkedin} target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </LinkButton>
       </div>
     </Section>
   )
