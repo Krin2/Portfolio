@@ -28,10 +28,10 @@ describe('App', () => {
     }
   })
 
-  it('muestra solo los 5 proyectos actuales, sin los retirados', () => {
+  it('muestra solo los 6 proyectos actuales, sin los retirados', () => {
     const { container } = renderApp()
     const projects = container.querySelector('#projects')!
-    expect(within(projects as HTMLElement).getAllByRole('article')).toHaveLength(5)
+    expect(within(projects as HTMLElement).getAllByRole('article')).toHaveLength(6)
 
     for (const removed of [
       'Pokedex',
@@ -44,6 +44,21 @@ describe('App', () => {
     ]) {
       expect(screen.queryByText(removed)).not.toBeInTheDocument()
     }
+  })
+
+  it('enlaza solo el codigo de la plataforma multi-agente, sin demo', () => {
+    const { container } = renderApp()
+    const projects = container.querySelector('#projects') as HTMLElement
+    const card = within(projects)
+      .getByRole('heading', { name: 'Plataforma multi-agente de operaciones' })
+      .closest('article') as HTMLElement
+
+    expect(within(card).getByRole('link', { name: 'Ver código →' })).toHaveAttribute(
+      'href',
+      'https://github.com/Krin2/multi-agent-ops-platform',
+    )
+    expect(within(card).queryByRole('link', { name: 'Ver demo →' })).not.toBeInTheDocument()
+    expect(within(card).getByText('LangGraph')).toBeInTheDocument()
   })
 
   it('enlaza la demo y el codigo del demo de RAG, en el grupo de IA', () => {

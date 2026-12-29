@@ -136,6 +136,11 @@
     "demo": "View demo →",
     "code": "View code →",
     "items": {
+      "multiAgentOps": {
+        "name": "Multi-agent operations platform",
+        "alt": "Answer with cited sources and the restock order issued after approval",
+        "desc": "A supervisor coordinates agents that research with hybrid RAG, analyze and write cited answers. Orders that cost money wait for human approval and every run is traced. Runs with Docker."
+      },
       "ragDemo": {
         "name": "Document Q&A (RAG)",
         "alt": "RAG demo answering with citations which databases were used, with the retrieved chunks",

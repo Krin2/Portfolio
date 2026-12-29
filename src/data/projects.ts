@@ -3,8 +3,10 @@ import componentLibrary from '../assets/component-library.png'
 import authFlow from '../assets/auth-flow.png'
 import hmiSimulator from '../assets/hmi-simulator.png'
 import ragDemo from '../assets/rag-demo.png'
+import multiAgentOps from '../assets/multi-agent-ops.png'
 
-export type ProjectId = 'ragDemo' | 'graphToSql' | 'componentLibrary' | 'authFlow' | 'hmiSimulator'
+export type ProjectId =
+  'multiAgentOps' | 'ragDemo' | 'graphToSql' | 'componentLibrary' | 'authFlow' | 'hmiSimulator'
 export type ProjectGroup = 'ai' | 'backend' | 'frontend' | 'automation'
 
 export interface Project {
@@ -22,6 +24,14 @@ export const projectGroups: ProjectGroup[] = ['ai', 'backend', 'frontend', 'auto
 
 // Los textos (nombre, alt, descripcion) estan en locales/*.json bajo projects.items.<id>
 export const projects: Project[] = [
+  {
+    id: 'multiAgentOps',
+    group: 'ai',
+    image: multiAgentOps,
+    // Sin demo publicada: necesita Docker y claves de OpenAI y Pinecone
+    repo: 'https://github.com/Krin2/multi-agent-ops-platform',
+    tags: ['LangGraph', 'Python', 'FastAPI', 'Redis', 'RAG', 'Docker'],
+  },
   {
     id: 'ragDemo',
     group: 'ai',

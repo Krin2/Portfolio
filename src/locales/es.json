@@ -136,6 +136,11 @@
     "demo": "Ver demo →",
     "code": "Ver código →",
     "items": {
+      "multiAgentOps": {
+        "name": "Plataforma multi-agente de operaciones",
+        "alt": "Respuesta con fuentes citadas y la orden de reposición emitida tras la aprobación",
+        "desc": "Un supervisor coordina agentes que investigan con RAG híbrido, analizan y redactan con citas. Las órdenes con costo esperan aprobación humana y cada ejecución queda trazada. Se levanta con Docker."
+      },
       "ragDemo": {
         "name": "Preguntas y respuestas sobre documentos (RAG)",
         "alt": "Demo de RAG respondiendo con citas qué bases de datos usó y los fragmentos recuperados",
