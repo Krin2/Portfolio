@@ -174,13 +174,13 @@
     "degreeOrg": "National University of Córdoba",
     "coursesTitle": "Courses",
     "ai": "AI Engineering",
-    "aiOrg": "Coderhouse (in progress)"
+    "aiOrg": "Coderhouse"
   },
   "about": {
     "title": "About me",
     "p1": "I was born in the province of Salta (Argentina), studied <strong>Electronic Engineering</strong> at the National University of Córdoba and live in Rafaela.",
     "p2": "Since 2021 I build software for clients in the US and Europe, focused on <strong>React</strong>, <strong>TypeScript</strong>, <strong>Node.js</strong> and <strong>NestJS</strong>, on FinTech, digital identity and blockchain projects. Before that I worked for 10 years in industrial automation.",
-    "p3": "I keep learning constantly: I'm currently studying AI Engineering at Coderhouse, alongside courses on Claude Code, Docker, React and NestJS.",
+    "p3": "I keep learning constantly: I completed AI Engineering at Coderhouse, alongside courses on Claude Code, Docker, React and NestJS.",
     "specializationsTitle": "Specializations",
     "specializations": {
       "fullStack": "Full Stack Development",
